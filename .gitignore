@@ -1,0 +1,7 @@
+.venv/
+data/state.json
+config.yml
+__pycache__/
+*.pyc
+.DS_Store
+.ruff_cache/
