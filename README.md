@@ -1,6 +1,6 @@
 # classroomctl
 
-A self-hosted, open-source GitHub Classroom replacement for instructors.
+A lightweight and self hosted CLI for managing GitHub-based coding assignments. 
 
 ## Status
 
